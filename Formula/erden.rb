@@ -1,4 +1,4 @@
-# Written by release/write-package-manifests.mjs in erden-sh/erden from release/pins/0.3.0.json, and updated
+# Written by release/write-package-manifests.mjs in erden-sh/erden from release/pins/0.3.1.json, and updated
 # by its release workflow. Do not edit by hand.
 class Erden < Formula
   desc "Check, package and publish ontologies with the Erden registry"
@@ -12,19 +12,19 @@ class Erden < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/erden-sh/erden/releases/download/v0.3.0/erden-0.3.0-darwin-arm64.tar.xz"
-      sha256 "d48b8654320cdc9d20999584291c001a77e568dd045a7b83286cc08d9ecce96e"
+      url "https://github.com/erden-sh/erden/releases/download/v0.3.1/erden-0.3.1-darwin-arm64.tar.xz"
+      sha256 "26396cb2657c6fee9450bc0726b4c2a53dac0969055c189e5417ec8be116928a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/erden-sh/erden/releases/download/v0.3.0/erden-0.3.0-linux-arm64.tar.xz"
-      sha256 "dd8322a40e71434497ee143e6193623b6dcb45a4fabf90ad66aabf156b2fb387"
+      url "https://github.com/erden-sh/erden/releases/download/v0.3.1/erden-0.3.1-linux-arm64.tar.xz"
+      sha256 "f28988ab992a595869676bbdaad059da85440129736af0ce8f785ca04d8369d3"
     end
     on_intel do
-      url "https://github.com/erden-sh/erden/releases/download/v0.3.0/erden-0.3.0-linux-x64.tar.xz"
-      sha256 "69d8f5ac0688f18e05f3c3dd4005db713d6c0a9ce436050a538166f2f61b32b3"
+      url "https://github.com/erden-sh/erden/releases/download/v0.3.1/erden-0.3.1-linux-x64.tar.xz"
+      sha256 "e0ad8209d3b96518785696f7f51a56d28d580d4ec8ef969bc37704155f8bb3b7"
     end
   end
 
